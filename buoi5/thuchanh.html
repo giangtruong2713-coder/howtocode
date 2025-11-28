@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset style="width: 400px; background-color: bisque;">
+    <legend style="background-color: aquamarine; width: 500px">ĐĂNG KÝ HỌC VIÊN</legend>
+    <form action="">
+        <label for="name">Họ và tên</label>
+        <input type="text" id="name" name="name" required><br><br>
+        <label for="age">ngày sinh</label>
+        <input type="date" id="age" name="age" required><br><br>
+        <label for="Gender">Giới tính</label>
+        <label><input type="radio" id="Gender1" name="Gender" value="option1">Nam</label>
+        <label><input type="radio" id="Gender2" name="Gender" value="option2">Nữ</label><br><br>
+        <label for="address">Địa chỉ</label>
+            <textarea name="address" id="address" cols="30" rows="3"></textarea><br>
+        <label for="classroom">Lớp</label><br>
+        <select name="classroom" id="classroom">
+            <option value="1" style="text-align: center;">--Chọn lớp--</option>
+            <option value="2">Lập trình web 2024</option>
+            <option value="3">Lập trình Python 2024</option>
+        </select><br><br>
+        <label for="email">Email</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        <label for="number">Điện thoại</label><br>
+        <input type="tel" id="number" name="number" required><br><br>
+        <button type="submit">Đăng ký</button>
+        <button type="reset">Nhập lại</button>
+    </form>
+    </fieldset>
+    
+</body>
+</html>
